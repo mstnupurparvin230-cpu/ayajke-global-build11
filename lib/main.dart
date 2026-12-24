@@ -329,7 +329,7 @@ class _PropertySearchPageState extends State<PropertySearchPage> {
                   child: ListTile(
                     leading: const CircleAvatar(child: Icon(Icons.home_work)),
                     title: Row(children: [
-                      Expanded(child: Text(p['title'].toString())),,
+                      Expanded(child: Text(p['title'].toString())),
                       if (p['verified'] == true) const Icon(Icons.verified, size: 18),
                     ]),
                     subtitle: Text('${p['type']} • ${p['location']} • ${p['price']}'),
